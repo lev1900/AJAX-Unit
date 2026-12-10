@@ -4,7 +4,7 @@ let xhr = new XMLHttpRequest();
 xhr.open("GET","data.json");
 xhr.onload=function(){
     console.log(xhr.status);
-    console.log(dogRequest.responseText);
+    console.log(xhr.responseText);
 }
 xhr.onreadystatechange = function(){
     console.log(xhr.readyState);
@@ -22,3 +22,12 @@ dogRequest.onreadystatechange = function(){
     console.log(dogRequest.readyState);
 }
 dogRequest.send();
+
+/*
+1. let xhr = new XMLHttpRequest();
+2. dogRequest.send();
+3. file not found
+4. property because it tell you if the reuqest is done.
+
+
+*/
