@@ -22,7 +22,7 @@ xhr.onload=function(){
     console.log(data);
     console.log(data[0].address.city);
     console.log(data[1].email);
-    console.log(`${data[4].firstName}, ${data[4].lastName} lives at ${data[4].address.street} in ${data[4].address.city} ${data[4].address.state}`)
+    console.log(`${data[4].firstName} ${data[4].lastName} lives at ${data[4].address.street} in ${data[4].address.city} ${data[4].address.state}`)
 }
 
 xhr.send();
